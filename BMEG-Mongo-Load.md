@@ -66,12 +66,12 @@ $ARACHNE create $DB
 
 for a in `find $DIR -name "*.Vertex.json" `; do
     echo $a
-    $ARACHNE load --graph $DB --vertex $a
+    $ARACHNE mongoload --graph $DB --vertex $a
 done;
 
 for a in `find $DIR -name "*.Edge.json" `; do
     echo $a
-    $ARACHNE load --graph $DB --edge $a
+    $ARACHNE mongoload --graph $DB --edge $a
 done;
 ```
 
