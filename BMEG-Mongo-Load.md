@@ -20,6 +20,11 @@ storage:
     enabled: true
 ```
 
+Start Mongo
+```
+sudo service mongod start
+```
+
 Install GO
 ```
 curl -O https://dl.google.com/go/go1.10.linux-amd64.tar.gz
