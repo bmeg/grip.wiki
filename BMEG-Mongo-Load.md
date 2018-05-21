@@ -40,8 +40,7 @@ go install github.com/bmeg/arachne
 Update to branch 
 ```
 cd ~/go/src/github.com/bmeg/arachne/
-git checkout v0.2
-go get github.com/bmeg/arachne #get any new dependencies
+dep ensure
 ```
 
 Install swift-client
