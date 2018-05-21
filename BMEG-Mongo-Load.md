@@ -29,18 +29,20 @@ Install GO
 ```
 curl -O https://dl.google.com/go/go1.10.linux-amd64.tar.gz
 sudo tar -C /usr/local -xzf go1.10.linux-amd64.tar.gz
-export PATH=$PATH:/usr/local/go/bin
+export GOROOT=/usr/local/go
+export GOPATH=$HOME/go
+export PATH=$PATH:$GOROOT/bin
 ```
 
 Install Arachne
 ```
-go install github.com/bmeg/arachne
+go get github.com/bmeg/arachne
 ```
 
 Update to branch 
 ```
 cd ~/go/src/github.com/bmeg/arachne/
-dep ensure
+make
 ```
 
 Install swift-client
