@@ -8,8 +8,8 @@ sudo apt-get install -y mongodb-org
 
 Set mongo data dir to use local ephemeral disk (`/mnt` on VM)
 ```
-sudo mkdir /mnt/ubuntu
-sudo chown ubuntu /mnt/ubuntu
+sudo mkdir /mnt/mongodb
+sudo chown mongodb /mnt/mongodb
 ```
 Edit `/etc/mongod.conf` and set 
 ```
