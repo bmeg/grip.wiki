@@ -68,8 +68,6 @@ DIR=$1
 ARACHNE=$HOME/go/bin/arachne
 DB=bmeg
 
-$ARACHNE create $DB
-
 for a in `find $DIR -name "*.Vertex.json" `; do
     echo $a
     $ARACHNE mongoload --graph $DB --vertex $a
@@ -83,10 +81,11 @@ done;
 
 Load the database
 ```
+arachne create bmeg
 ./bmeg_load.sh /mnt/bmeg/protograph/
 ```
 
 Start the server
 ```
-~/go/bin/arachne server --mongo localhost
+arachne server --mongo-url localhost
 ```
