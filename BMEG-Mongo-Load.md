@@ -36,12 +36,10 @@ export PATH=$PATH:$GOROOT/bin
 
 Install Arachne
 ```
-go get github.com/bmeg/arachne
-```
-
-Update to branch 
-```
-cd ~/go/src/github.com/bmeg/arachne/
+mkdir -p $GOPATH/github.com/bmeg
+cd $GOPATH/github.com/bmeg
+git clone https://github.com/bmeg/arachne.git
+cd arachne
 make
 ```
 
