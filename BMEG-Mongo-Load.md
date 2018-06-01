@@ -68,12 +68,12 @@ DB=bmeg
 
 for a in `find $DIR -name "*.Vertex.json" `; do
     echo $a
-    $ARACHNE mongoload --graph $DB --vertex $a
+    $ARACHNE mongoload $DB --vertex $a
 done;
 
 for a in `find $DIR -name "*.Edge.json" `; do
     echo $a
-    $ARACHNE mongoload --graph $DB --edge $a
+    $ARACHNE mongoload $DB --edge $a
 done;
 ```
 
