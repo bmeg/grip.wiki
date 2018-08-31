@@ -1,1 +1,1 @@
-Welcome to the arachne wiki!
+Welcome to the GRIP wiki!
