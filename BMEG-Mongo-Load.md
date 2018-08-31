@@ -34,12 +34,12 @@ export GOPATH=$HOME/go
 export PATH=$PATH:$GOROOT/bin
 ```
 
-Install Arachne
+Install GRIP
 ```
 mkdir -p $GOPATH/src/github.com/bmeg
 cd $GOPATH/src/github.com/bmeg
-git clone https://github.com/bmeg/arachne.git
-cd arachne
+git clone https://github.com/bmeg/grip.git
+cd grip
 make
 ```
 
@@ -63,27 +63,27 @@ Bulk Loader Script (bmeg_load.sh)
 
 DIR=$1
 
-ARACHNE=$HOME/go/bin/arachne
+GRIP=$HOME/go/bin/grip
 DB=bmeg
 
 for a in `find $DIR -name "*.Vertex.json" `; do
     echo $a
-    $ARACHNE mongoload $DB --vertex $a
+    $grip mongoload $DB --vertex $a
 done;
 
 for a in `find $DIR -name "*.Edge.json" `; do
     echo $a
-    $ARACHNE mongoload $DB --edge $a
+    $grip mongoload $DB --edge $a
 done;
 ```
 
 Load the database
 ```
-arachne create bmeg
+grip create bmeg
 ./bmeg_load.sh /mnt/bmeg/protograph/
 ```
 
 Start the server
 ```
-arachne server --mongo-url localhost
+grip server --mongo-url localhost
 ```
